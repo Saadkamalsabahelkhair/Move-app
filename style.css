@@ -177,7 +177,10 @@ main p span {
     font-size: 30px;
     font-weight: bold;
 }
-
+a {
+    text-decoration: none;
+    color: inherit;
+}
 .list-items {
     margin-top: 20px;
     display: flex;
